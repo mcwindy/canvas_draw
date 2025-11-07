@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Drawing App JavaScript</title>
+    <link rel="stylesheet" href="assets/style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="container">
+      <section class="tools-board">
+        <div class="tool-section">
+          <label class="title">工具</label>
+          <ul class="options tool-options">
+            <li class="option active tool" id="brush">
+              <img src="assets/icons/brush.svg" alt="" />
+              <span>笔刷</span>
+            </li>
+            <li class="option tool" id="eraser">
+              <img src="assets/icons/eraser.svg" alt="" />
+              <span>橡皮</span>
+            </li>
+            <li class="option tool" id="rectangle">
+              <img src="assets/icons/rectangle.svg" alt="" />
+              <span>矩形</span>
+            </li>
+            <li class="option tool" id="circle">
+              <img src="assets/icons/circle.svg" alt="" />
+              <span>圆形</span>
+            </li>
+            <li class="option tool" id="line">
+              <img src="assets/icons/line.svg" alt="" />
+              <span>直线</span>
+            </li>
+            <li class="option tool" id="pan">
+              <img src="assets/icons/pan.svg" alt="" />
+              <span>平移</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="tool-section">
+          <label class="title">颜色</label>
+          <ul class="options color-options">
+            <li class="option selected"></li>
+            <li class="option"></li>
+            <li class="option"></li>
+            <li class="option">
+              <input type="color" class="color-picker" value="#E02020" />
+            </li>
+            <li class="option">
+              <input type="color" class="color-picker" value="#6dd400" />
+            </li>
+            <li class="option">
+              <input type="color" class="color-picker" value="#4A98F7" />
+            </li>
+            <li class="option"></li>
+            <li class="option"></li>
+            <li class="option"></li>
+            <li class="option"></li>
+            <li class="option"></li>
+            <li class="option"></li>
+          </ul>
+        </div>
+
+        <div class="tool-section settings">
+          <div class="setting-item">
+            <label class="title">压感笔</label>
+            <input type="checkbox" id="pen-mode-checkbox" />
+          </div>
+          <div class="setting-item">
+            <label class="title">宽度</label>
+            <input type="range" id="size-slider" min="2" max="30" value="5" />
+          </div>
+        </div>
+
+        <div class="tool-section actions">
+          <div class="button-group">
+            <button class="undo" disabled="disabled">撤销</button>
+            <button class="redo" disabled="disabled">重做</button>
+          </div>
+          <div class="button-group">
+            <button class="clear-canvas">清空</button>
+            <button class="save-img">另存为</button>
+          </div>
+          <div class="button-group">
+            <button class="zoom-in">+</button>
+            <button class="zoom-out">-</button>
+            <button class="zoom-reset">重置</button>
+          </div>
+          <div class="button-group">
+            <button class="save-local">保存</button>
+            <button class="load-local">加载</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="drawing-board">
+        <canvas></canvas>
+      </section>
+    </div>
+  </body>
+</html>
